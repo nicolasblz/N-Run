@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="N-Run">
 <rect width="64" height="64" rx="15" fill="#FFFFFF"/>
-<g transform="translate(13.5 10)"><g fill="#7954DD">
+<g transform="translate(13.5 10)"><g fill="#8665E0">
   <path d="M0 42V6h9l19 23V17l9-5v30h-9L9 19v23Z"/>
   <path d="M28 12V5l9-5v7Z"/>
 </g></g>
