@@ -33,7 +33,7 @@ function navButton([id, label]) {
 export function mountShell() {
   document.querySelector('#app-shell').outerHTML = `
     <aside class="sidebar">
-      <a class="site-logo" href="/" aria-label="N-Run home"><img src="logos/n-run.svg" alt="N-Run"></a>
+      <a class="site-logo" href="/" aria-label="N-Run home"><img src="logos/n-run.svg?v=8665e0" alt="N-Run"></a>
       <nav aria-label="Main navigation">${pages.map(navButton).join('')}</nav>
     </aside>
     <header>
