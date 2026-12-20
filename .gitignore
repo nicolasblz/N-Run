@@ -1,0 +1,7 @@
+# The Windows shortcut contains absolute paths. Only App is portable.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/SETUP_PROMPT.md
+!/App/

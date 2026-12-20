@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "run"
+version = "3.3.0"
+description = "Reproducible running session reconstruction from FIT measurements"
+requires-python = ">=3.12"
+dependencies = ["garmin-fit-sdk==21.218.0", "tzdata==2025.2", "shapely==2.1.2"]
+
+[project.scripts]
+run = "run.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+run = ["static/*", "static/logos/*", "static/vendor/*"]
